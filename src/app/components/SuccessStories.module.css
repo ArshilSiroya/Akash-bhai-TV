@@ -1,0 +1,604 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+  padding: 30px 40px;
+  overflow: hidden;
+  position: relative;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #2096B3;
+  margin-bottom: 8px;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.content {
+  width: 100%;
+  max-width: 1600px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  height: calc(100vh - 150px);
+  align-items: start;
+}
+
+/* Testimonial Card */
+.testimonialCard {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 40px rgba(32, 150, 179, 0.15);
+  border: 2px solid rgba(32, 150, 179, 0.1);
+  position: relative;
+  animation: fadeIn 0.5s ease-in;
+  height: fit-content;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.testimonialHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.patientInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.patientAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2096B3 0%, #4db8d1 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(32, 150, 179, 0.3);
+}
+
+.patientName {
+  font-size: 18px;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 3px;
+}
+
+.patientLocation {
+  font-size: 13px;
+  color: #2096B3;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.patientCondition {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.rating {
+  display: flex;
+  gap: 3px;
+}
+
+.star {
+  font-size: 16px;
+}
+
+.testimonialBody {
+  margin-bottom: 15px;
+}
+
+.testimonialText {
+  font-size: 16px;
+  color: #374151;
+  font-weight: 500;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+.results {
+  display: flex;
+  gap: 30px;
+  padding: 15px;
+  background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.resultItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.resultLabel {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.resultValue {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2096B3;
+}
+
+.storyIndicator {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.indicatorDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  transition: all 0.3s ease;
+}
+
+.indicatorDot.active {
+  background: #2096B3;
+  width: 30px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(32, 150, 179, 0.5);
+}
+
+/* Awards Section */
+.awardsSection {
+  width: 100%;
+  grid-column: 1 / -1;
+}
+
+.sectionTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2096B3;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.awardsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.awardCard {
+  background: white;
+  padding: 15px 12px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(32, 150, 179, 0.1);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.awardCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(32, 150, 179, 0.2);
+  border-color: #4db8d1;
+}
+
+.awardIcon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.awardTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2096B3;
+  margin-bottom: 4px;
+}
+
+.awardYear {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Instagram Section */
+.instagramSection {
+  width: 100%;
+  height: fit-content;
+}
+
+.instagramCard {
+  background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 50%, #fcb045 100%);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 40px rgba(131, 58, 180, 0.3);
+  color: white;
+}
+
+.instagramHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.instagramIcon {
+  font-size: 36px;
+  background: rgba(255, 255, 255, 0.2);
+  width: 55px;
+  height: 55px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+}
+
+.instagramTitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.instagramHandle {
+  font-size: 16px;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+.instagramStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.statBox {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.statNumber {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.statLabel {
+  font-size: 11px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.instagramCTA {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ctaText {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ctaIcon {
+  font-size: 18px;
+}
+
+.instagramQR {
+  flex-shrink: 0;
+}
+
+.qrPlaceholder {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.qrIcon {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.qrText {
+  font-size: 10px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+/* Recognition Section */
+.recognitionSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 2px solid #e5e7eb;
+  grid-column: 1 / -1;
+}
+
+.recognitionBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #2096B3 0%, #4db8d1 100%);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(32, 150, 179, 0.3);
+}
+
+.badgeIcon {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Google Reviews Section */
+.googleSection {
+  width: 100%;
+  grid-column: 1 / -1;
+  margin-top: 10px;
+}
+
+.googleCard {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 25px rgba(32, 150, 179, 0.15);
+  border: 2px solid rgba(32, 150, 179, 0.1);
+}
+
+.googleHeader {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.googleLogo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4285f4 0%, #34a853 50%, #fbbc05 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(66, 133, 244, 0.3);
+}
+
+.googleInfo {
+  flex: 1;
+}
+
+.googleTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 5px;
+}
+
+.googleRating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ratingStars {
+  display: flex;
+  gap: 2px;
+}
+
+.googleStar {
+  font-size: 16px;
+  color: #fbbc05;
+}
+
+.ratingNumber {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2096B3;
+}
+
+.ratingCount {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.googleReviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 15px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.googleReviewItem {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 10px;
+  border-left: 3px solid #4285f4;
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.reviewerInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reviewerAvatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2096B3 0%, #4db8d1 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.reviewerName {
+  font-size: 14px;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 2px;
+}
+
+.reviewLocation {
+  font-size: 11px;
+  color: #2096B3;
+  font-weight: 600;
+}
+
+.reviewRating {
+  display: flex;
+  gap: 2px;
+}
+
+.reviewStar {
+  font-size: 12px;
+  color: #fbbc05;
+}
+
+.reviewText {
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.reviewTime {
+  font-size: 11px;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.googleCTA {
+  text-align: center;
+  padding-top: 10px;
+  border-top: 2px solid #e5e7eb;
+}
+
+.viewAllButton {
+  display: inline-block;
+  background: linear-gradient(135deg, #4285f4 0%, #34a853 100%);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(66, 133, 244, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.viewAllButton:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 20px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .testimonialCard {
+    padding: 25px;
+  }
+
+  .results {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .awardsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .instagramStats {
+    grid-template-columns: 1fr;
+  }
+
+  .instagramCTA {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+

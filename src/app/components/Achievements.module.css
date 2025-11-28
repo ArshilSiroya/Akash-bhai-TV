@@ -1,0 +1,365 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+  padding: 40px 40px 60px 40px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 800;
+  color: #2096B3;
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  font-size: 24px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Verified Badge - Top Right Corner */
+.verifiedBadge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(32, 150, 179, 0.95);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(32, 150, 179, 0.4);
+  z-index: 10;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.verifiedIcon {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Option 2: Top Ribbon Banner Style - Uncomment to use */
+/*
+.verifiedBadge {
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(135deg, #2096B3 0%, #4db8d1 100%);
+  color: white;
+  padding: 10px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgba(32, 150, 179, 0.4);
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%);
+}
+
+.verifiedBadge::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-top: 20px solid #2096B3;
+}
+
+.verifiedIcon {
+  margin-right: 8px;
+  font-size: 18px;
+}
+*/
+
+/* Option 3: Corner Badge Style - Uncomment to use */
+/*
+.verifiedBadge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(32, 150, 179, 0.95);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px 0 8px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(32, 150, 179, 0.4);
+  z-index: 10;
+  backdrop-filter: blur(10px);
+}
+
+.verifiedIcon {
+  font-size: 16px;
+  font-weight: 700;
+}
+*/
+
+/* Option 4: Subtle Badge with Border - Uncomment to use */
+/*
+.verifiedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  color: #2096B3;
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: 2px solid #2096B3;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(32, 150, 179, 0.1);
+}
+
+.verifiedIcon {
+  font-size: 18px;
+  color: #4db8d1;
+}
+*/
+
+/* Option 5: Minimal Text with Icon - Uncomment to use */
+/*
+.verifiedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #2096B3;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}
+
+.verifiedIcon {
+  font-size: 16px;
+}
+*/
+
+.credibilityFooter {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px solid #e5e7eb;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.footerText {
+  font-size: 16px;
+  color: #6b7280;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.footerIcon {
+  font-size: 18px;
+}
+
+.content {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.statCard {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(32, 150, 179, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(32, 150, 179, 0.2);
+  border-color: #4db8d1;
+}
+
+.statIcon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.statValue {
+  font-size: 42px;
+  font-weight: 800;
+  color: #2096B3;
+  margin-bottom: 8px;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 18px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.graphSection {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(32, 150, 179, 0.1);
+  margin-top: 20px;
+}
+
+.graphTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2096B3;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.barGraph {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.barItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.barLabel {
+  font-size: 20px;
+  font-weight: 600;
+  color: #374151;
+  min-width: 150px;
+  text-align: right;
+}
+
+.barContainer {
+  flex: 1;
+  height: 35px;
+  background: #e5e7eb;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  background: linear-gradient(90deg, #2096B3 0%, #4db8d1 100%);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 12px;
+  animation: slideIn 1.5s ease-out;
+  position: relative;
+}
+
+@keyframes slideIn {
+  from {
+    width: 0;
+  }
+}
+
+.barValue {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.satisfactionSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.satisfactionCard {
+  background: linear-gradient(135deg, #2096B3 0%, #4db8d1 100%);
+  padding: 50px 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 15px 40px rgba(32, 150, 179, 0.3);
+  transition: transform 0.3s ease;
+  max-width: 500px;
+  width: 100%;
+}
+
+.satisfactionCard:hover {
+  transform: translateY(-5px);
+}
+
+.satisfactionIcon {
+  font-size: 56px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.satisfactionValue {
+  font-size: 64px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  line-height: 1;
+}
+
+.satisfactionLabel {
+  font-size: 20px;
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 20px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .barItem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .barLabel {
+    min-width: auto;
+    text-align: left;
+  }
+}
+
