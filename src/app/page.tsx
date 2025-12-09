@@ -8,10 +8,10 @@ import SuccessStories from "./components/SuccessStories";
 import styles from "./page.module.css";
 
 const screens = [
-  // { component: DoctorIntro, duration: 12000 }, // 12 seconds
+  { component: DoctorIntro, duration: 12000 }, // 12 seconds
   { component: PatientVideos, duration: 12000 }, // 12 seconds
-  // { component: Achievements, duration: 12000 }, // 10 seconds
-  // { component: SuccessStories, duration: 14000 }, // 12 seconds
+  { component: Achievements, duration: 12000 }, // 10 seconds
+  { component: SuccessStories, duration: 14000 }, // 12 seconds
 ];
 
 export default function Home() {
